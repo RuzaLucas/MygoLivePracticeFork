@@ -4,6 +4,9 @@ update_playlist.py
 .venv/
 __pycache__/
 
+# Locally downloaded MediaPipe pose model
+/models/
+
 # Locally supplied performance data and audio
 /assets/mayoiuta.local.js
 /assets/mayoiuta.local.tmp

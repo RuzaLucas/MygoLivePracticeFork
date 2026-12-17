@@ -145,7 +145,9 @@ node scripts/check-mayoiuta-rooms.cjs http://127.0.0.1:18768/ --transfer
 
 联机房间、聊天、房间媒体与语音只有自托管后端提供；GitHub Pages 上是单人版本。
 
-需要 **Python 3.12** 或更新版本。在仓库根目录运行：
+需要 **Python 3.12** 或更新版本。在 macOS 上，可在 Finder 双击 [`start-local.command`](start-local.command)，也可以在仓库根目录运行 `./start-local.command`。脚本会准备 `.venv`、安装后端依赖，并在服务就绪后打开浏览器。按 `Ctrl+C` 停止服务。如果 8080 端口被占用，可运行 `MYGO_PORT=8081 ./start-local.command`。
+
+也可以在仓库根目录手动启动：
 
 ```sh
 python3 -m venv .venv
