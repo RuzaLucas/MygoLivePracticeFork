@@ -263,7 +263,7 @@ async function loadPoses() {
   try {
     const [core, extra] = await Promise.all([
       loadTechniqueBundle('public', './wotagei-public-poses.js'),
-      loadTechniqueBundle('extra', './wotagei-extra-poses.js?v=2').catch(error => {
+      loadTechniqueBundle('extra', './wotagei-extra-poses.js?v=3').catch(error => {
         console.warn('Extra wotagei motion:', error);
         return {};
       }),
